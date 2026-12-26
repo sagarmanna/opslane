@@ -2,6 +2,10 @@
 
 Small request triage and assignment app built with Next.js App Router, TypeScript, and a local JSON store. No login or external service is required.
 
+## Live demo
+
+[Open OpsLane](https://opslane.onrender.com/)
+
 ## Setup and run
 
 Requires Node.js 20.9 or newer.
